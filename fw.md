@@ -1,0 +1,5 @@
+* [MTK](https://github.com/d3vk17N0/wiki-1kit/wiki/mtk)
+* [Qualcomm](https://github.com/d3vk17N0/wiki-1kit/wiki/qualcomm)
+* [Spreadtrum](https://github.com/d3vk17N0/wiki-1kit/wiki/spreadtrum)
+* [Apple](https://github.com/d3vk17N0/wiki-1kit/wiki/apple)
+* [ПоТелефонам](https://github.com/d3vk17N0/wiki-1kit/wiki/phones)
