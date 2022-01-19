@@ -1,0 +1,1 @@
+* [Sps 3 slim](https://github.com/d3vk17N0/wiki-1kit/wiki/sps3slim)
