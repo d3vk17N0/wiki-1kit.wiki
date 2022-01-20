@@ -1,0 +1,1 @@
+* [x53](https://github.com/d3vk17N0/wiki-1kit/wiki/Doogee/x53)
