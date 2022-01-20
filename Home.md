@@ -4,3 +4,4 @@ wiki группы тех.поддержки!
 * [Ноуты & ПК etc.](https://github.com/d3vk17N0/wiki-1kit/wiki/Devices)
 * [IoT](https://github.com/d3vk17N0/wiki-1kit/wiki/iot)
 * [TODO](https://github.com/d3vk17N0/wiki-1kit/wiki/todo)
+* [Admin](/admin)
