@@ -1,3 +1,5 @@
+* [China phones](https://github.com/d3vk17N0/wiki-1kit/wiki/chinaphones)
 * [Doogee](https://github.com/d3vk17N0/wiki-1kit/wiki/Doogee)
 * [iPhone](https://github.com/d3vk17N0/wiki-1kit/wiki/iphone)
-* [China phones](https://github.com/d3vk17N0/wiki-1kit/wiki/chinaphones)
+* [Nokia](https://github.com/d3vk17N0/wiki-1kit/wiki/Nokia)
+* [Sony](https://github.com/d3vk17N0/wiki-1kit/wiki/Sony)
