@@ -1,1 +1,1 @@
-* [TA-1238](https://github.com/d3vk17N0/wiki-1kit/wiki/ta1238)
+* [TA-1283](https://github.com/d3vk17N0/wiki-1kit/wiki/ta1238)
