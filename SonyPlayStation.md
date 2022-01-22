@@ -1,1 +1,1 @@
-* [Sps 3 slim 2K](https://github.com/d3vk17N0/wiki-1kit/wiki/sps3slim2k)
+* [SPS3 slim 2K](https://github.com/d3vk17N0/wiki-1kit/wiki/sps3slim2k)
