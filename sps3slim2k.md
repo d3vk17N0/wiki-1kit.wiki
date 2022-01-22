@@ -50,7 +50,11 @@
 
 * [CFW](https://github.com/d3vk17N0/wiki-1kit/wiki/sps3slim2k#cfw)
 
-  1. Делаем [Dump](https://github.com/d3vk17N0/wiki-1kit/wiki/sps3slim2k#dump)
+  ➤[CFW Видео](https://www.youtube.com/watch?v=SchgWgosMRo)
+
+  ➤шаг1:
+  Делаем [Dump](https://github.com/d3vk17N0/wiki-1kit/wiki/sps3slim2k#dump)
+  ➤шаг2:
   1. В закладке Flash Memory Manager тыкаем на пункт Flash Memory Patch и выбираем Load Patch from HTTPS
   1. Патч загружается и проверяется
   1. Теперь выбираем последний пункт "Apply loaded Patch". НЕ ОСТАНАВЛИВАЙТЕ ПРОЦЕСС ПОСЛЕ ЗАПУСКА
