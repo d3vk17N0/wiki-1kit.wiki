@@ -45,6 +45,7 @@
 * [HEN](https://github.com/d3vk17N0/wiki-1kit/wiki/sps3slim2k#hen)
 
   ➤[HEN Видео](https://www.youtube.com/watch?v=rRGfuMDuGzw)
+
   ➤Для установки русифицированного HEN, в строке адреса пропишите - https://nikolaevich23.github.io
 
 * [CFW](https://github.com/d3vk17N0/wiki-1kit/wiki/sps3slim2k#cfw)
