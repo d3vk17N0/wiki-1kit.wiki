@@ -1,2 +1,5 @@
+* [Recovery Mode](https://github.com/d3vk17N0/wiki-1kit/wiki/sps3slim2k#rm)
 * [Dump](#)
 * [Flash](https://www.pspx.ru/forum/showthread.php?t=109943)
+* [HEN](https://github.com/d3vk17N0/wiki-1kit/wiki/sps3slim2k#hen)
+* [CFW](https://github.com/d3vk17N0/wiki-1kit/wiki/sps3slim2k#cfw)
