@@ -1,1 +1,1 @@
-* [Nokia](https://github.com/d3vk17N0/wiki-1kit/wiki/Nokia-ta-1238)
+* [TA-1238](https://github.com/d3vk17N0/wiki-1kit/wiki/Nokia_ta1238)
