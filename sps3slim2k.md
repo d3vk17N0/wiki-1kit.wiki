@@ -32,7 +32,7 @@
 Тип Соединения: по Кабелю через Роутер
 Тип Соединения: по WIFI через Роутер
 
-шаг2:
+  шаг2:
   1. Заходим в браузер ps3, у Вас загрузиться домашняя страница www.ps3xploit.net/bgtoolset/, установленная на прошлом шаге.
   1. Выбираем закладку Flash Memory Manager
   Тыкаем на пункт Flash Memory и выбираем Save Flash Memory Backup:
@@ -48,7 +48,7 @@
 
 * [CFW](https://github.com/d3vk17N0/wiki-1kit/wiki/sps3slim2k#cfw)
 
-шаг3:
+  шаг3:
   1. В закладке Flash Memory Manager тыкаем на пункт Flash Memory Patch и выбираем Load Patch from HTTPS
   1. Патч загружается и проверяется
   1. Теперь выбираем последний пункт "Apply loaded Patch". НЕ ОСТАНАВЛИВАЙТЕ ПРОЦЕСС ПОСЛЕ ЗАПУСКА
