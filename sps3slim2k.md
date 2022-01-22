@@ -38,12 +38,13 @@
   Тыкаем на пункт Flash Memory и выбираем Save Flash Memory Backup:
   Выбираем куда сохранить (dev_usb000 и dev_usb001 будет отображаться после того как вставим флешку fat32 mbr в соответствующий порт):
   Жмем кнопку Save. Ждем пока сохранит.
+
   (* Проверяем сохраненные дампы. Имейте ввиду, что если программа покажет что ваш дамп исправен это не означает что он на 100% корректен, однако если появляется сообщение об ошибке - будьте уверены - она точно есть. Пользуйтесь этим софтом как вспомогательным инструментом, снимайте дамп несколько раз и сравнивайте результат чтобы быть уверенным на 100%)
 
 * [Flash](https://www.pspx.ru/forum/showthread.php?t=109943)
 * [HEN](https://github.com/d3vk17N0/wiki-1kit/wiki/sps3slim2k#hen)
 
-  ➤[HEN Видео](➤https://www.youtube.com/watch?v=rRGfuMDuGzw)
+  ➤[HEN Видео](https://www.youtube.com/watch?v=rRGfuMDuGzw)
   ➤Для установки русифицированного HEN, в строке адреса пропишите - https://nikolaevich23.github.io
 
 * [CFW](https://github.com/d3vk17N0/wiki-1kit/wiki/sps3slim2k#cfw)
