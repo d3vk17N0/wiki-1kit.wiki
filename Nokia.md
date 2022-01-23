@@ -1,1 +1,2 @@
+* [Secret Codes](https://codeexercise.com/all-nokia-mobile-dialing-secret-codes/amp)
 * [TA-1283](https://github.com/d3vk17N0/wiki-1kit/wiki/TA-1283)
