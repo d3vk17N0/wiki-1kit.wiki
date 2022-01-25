@@ -1,3 +1,6 @@
+
+* [Замена HDD](https://www.pspx.ru/forum/archive/index.php/t-106749-p-2.html)
+
 * [RECOVERY Mode](https://github.com/d3vk17N0/wiki-1kit/wiki/sps3slim2k#rm)
   
   1. Выключить приставку в режим ожидания (Stand-by). 
