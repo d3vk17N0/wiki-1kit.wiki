@@ -1,3 +1,5 @@
 * [USSD Secret Codes 1](https://codeexercise.com/all-nokia-mobile-dialing-secret-codes/amp)
 * [USSD Secret Codes 2](https://tricks.nayag.com/nokia-secret-codes)
+* [Recovery Mode](https://www.techmesto.com/recovery-and-download-mode-in-nokia/amp)
+
 * [TA-1283](https://github.com/d3vk17N0/wiki-1kit/wiki/TA-1283)
