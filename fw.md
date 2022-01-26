@@ -5,6 +5,6 @@
 * [ПоТелефонам](https://github.com/d3vk17N0/wiki-1kit/wiki/phones)
 * [Unlock](https://github.com/d3vk17N0/wiki-1kit/wiki/phones#Unlock)
   * [Link1](http://neustrikez.blogspot.com/2015/04/iphone-ipad.html?m=1)
-  * [Link2](https://www.google.com/amp/s/geekofia.wordpress.com/2017/10/16/crack-android-pattern-lock-using-kali-linux/amp)
+  * [With Kali link1](https://geekofia.wordpress.com/2017/10/16/crack-android-pattern-lock-using-kali-linux/amp)
 
 
