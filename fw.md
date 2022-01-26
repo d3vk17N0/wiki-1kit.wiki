@@ -3,8 +3,9 @@
 * [Spreadtrum](https://github.com/d3vk17N0/wiki-1kit/wiki/spreadtrum)
 * [Apple](https://github.com/d3vk17N0/wiki-1kit/wiki/Apple)
 * [ПоТелефонам](https://github.com/d3vk17N0/wiki-1kit/wiki/phones)
-* [Unlock](https://github.com/d3vk17N0/wiki-1kit/wiki/phones#Unlock)
+* [_Unlock](https://github.com/d3vk17N0/wiki-1kit/wiki/fw#Unlock)
   * [Link1](http://neustrikez.blogspot.com/2015/04/iphone-ipad.html?m=1)
   * [With Kali link1](https://geekofia.wordpress.com/2017/10/16/crack-android-pattern-lock-using-kali-linux/amp)
+* [_FRP](https://github.com/d3vk17N0/wiki-1kit/wiki/fw#FRP)
 
 
