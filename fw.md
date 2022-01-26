@@ -3,3 +3,7 @@
 * [Spreadtrum](https://github.com/d3vk17N0/wiki-1kit/wiki/spreadtrum)
 * [Apple](https://github.com/d3vk17N0/wiki-1kit/wiki/Apple)
 * [ПоТелефонам](https://github.com/d3vk17N0/wiki-1kit/wiki/phones)
+* [Unlock](https://github.com/d3vk17N0/wiki-1kit/wiki/phones#Unlock)
+  * [Link1](http://neustrikez.blogspot.com/2015/04/iphone-ipad.html?m=1)
+
+
