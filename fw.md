@@ -8,8 +8,7 @@
   * [With Kali link1](https://geekofia.wordpress.com/2017/10/16/crack-android-pattern-lock-using-kali-linux/amp)
 * [_FRP](https://github.com/d3vk17N0/wiki-1kit/wiki/fw#FRP)
 
-*  [Shell]
-(https://xakep.ru/2014/10/24/android-shell-script)
+*  [Shell](https://xakep.ru/2014/10/24/android-shell-script)
 
 *  [ADB and Bash](https://github.com/d3vk17N0/wiki-1kit/wiki/#ADB-and-Bash)
   
