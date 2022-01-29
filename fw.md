@@ -21,4 +21,23 @@
   adb reboot edl
   adb reboot edl
   ```
+*  [Fastboot and Bash](https://github.com/d3vk17N0/wiki-1kit/wiki/#Fastboot-and-Bash)
+  
+  ```bash
+  fastboot oem unlock
+  fastboot oem unlock-go
+  fastboot oem verified
+  fastboot oem device-info.preflash
+  fastboot oem enable-charger-screen
+  fastboot oem disable-charger-screen
+  fastboot oem erase
+  fastboot oem reboot-recovery
+  fastboot oem reboot-testmode
+  fastboot oem reboot-dloadmode
+  fastboot oem reboot-edl
+  fastboot oem continue
+  fastboot oem ramtest
 
+  fastboot oem dumppartition
+  fastboot oem dumppartition
+  ```
