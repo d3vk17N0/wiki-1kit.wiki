@@ -24,6 +24,8 @@
 *  [Fastboot and Bash](https://github.com/d3vk17N0/wiki-1kit/wiki/#Fastboot-and-Bash)
   
   ```bash
+  fastboot oem dumppartition
+  fastboot oem
   fastboot oem unlock
   fastboot oem unlock-go
   fastboot oem verified
@@ -37,7 +39,8 @@
   fastboot oem reboot-edl
   fastboot oem continue
   fastboot oem ramtest
-
-  fastboot oem dumppartition
-  fastboot oem dumppartition
+  ```
+  Загрузка в recovery.img
+  ```bash
+   fastboot boot recovery.img
   ```
