@@ -5,3 +5,6 @@
 
 * [Reset Password on Windows](http://www.hackcave.net/2015/10/hack-windows-10-login-password-in-2.html?m=0)
 
+* [SSH](https://github.com/d3vk17N0/wiki-1kit/wiki/Admin/SSH)
+
+* [VoIP](https://github.com/d3vk17N0/wiki-1kit/wiki/Admin/Asterisk-PBX)
