@@ -8,3 +8,5 @@
 * [SSH](https://github.com/d3vk17N0/wiki-1kit/wiki/SSH)
 
 * [VoIP](https://github.com/d3vk17N0/wiki-1kit/wiki/Asterisk-PBX)
+
+* [Ansible](https://github.com/d3vk17N0/wiki-1kit/wiki/Ansible)
