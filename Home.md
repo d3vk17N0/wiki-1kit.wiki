@@ -1,4 +1,4 @@
-# Wiki _группы тех.поддержки_!
+# Wiki _гру.тех.подд_!
 
 * [Телефоны](https://github.com/d3vk17N0/wiki-1kit/wiki/Телефоны)
 * [Ноуты & ПК etc.](https://github.com/d3vk17N0/wiki-1kit/wiki/Devices)
