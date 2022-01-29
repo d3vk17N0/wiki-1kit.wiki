@@ -3,3 +3,5 @@
 * [Recovery Mode](https://www.techmesto.com/recovery-and-download-mode-in-nokia/amp)
 
 * [TA-1283](https://github.com/d3vk17N0/wiki-1kit/wiki/TA-1283)
+
+* [Script unlock, simple](https://androidelf.com/skript-dlya-razblokirovki-ljubyh-ustrojstv-nokia)
