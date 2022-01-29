@@ -1,3 +1,7 @@
+*  [ADB and Bash](https://github.com/d3vk17N0/wiki-1kit/wiki/#ADB-and-Bash)
+  ```bash
+  adb shell input text XXXX && adb  shell input keyevent 66
+  ```
 * [MTK](https://github.com/d3vk17N0/wiki-1kit/wiki/mtk)
 * [Qualcomm](https://github.com/d3vk17N0/wiki-1kit/wiki/qualcomm)
 * [Spreadtrum](https://github.com/d3vk17N0/wiki-1kit/wiki/spreadtrum)
