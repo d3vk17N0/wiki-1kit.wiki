@@ -33,14 +33,17 @@
   fastboot oem enable-charger-screen
   fastboot oem disable-charger-screen
   fastboot oem erase
-  fastboot oem reboot-recovery
-  fastboot oem reboot-testmode
-  fastboot oem reboot-dloadmode
-  fastboot oem reboot-edl
   fastboot oem continue
   fastboot oem ramtest
   ```
   Загрузка в recovery.img
   ```bash
    fastboot boot recovery.img
+  ```
+  Загрузка телефона в разные режимы:
+  ```bash
+  fastboot oem reboot-recovery
+  fastboot oem reboot-testmode
+  fastboot oem reboot-dloadmode
+  fastboot oem reboot-edl
   ```
