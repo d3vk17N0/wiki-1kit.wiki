@@ -7,7 +7,7 @@
 
 * [SSH](https://github.com/d3vk17N0/wiki-1kit/wiki/SSH)
 
-* [I2P](https://habr.com/ru/post/555604)
+* [I2P. Приватность сервиса](https://habr.com/ru/post/555604)
 
 
 * [VoIP](https://github.com/d3vk17N0/wiki-1kit/wiki/Asterisk-PBX)
