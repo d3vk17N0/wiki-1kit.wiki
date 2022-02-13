@@ -4,5 +4,9 @@
 * [Прошивка Qualcomm Hs USB Qdloader 9008](https://rusadmin.biz/soveti/proshivka-qualcomm-hs-usb-qdloader-9008/)
 * [Прошивка Qualcomm через QFIL](https://rusadmin.biz/qfil)
 * [How to full backup any qualcomm phone, no root](https://forum.xda-developers.com/t/how-to-full-backup-any-qualcomm-phone-no-root.3570178)
+* [How To Backup and Restore Snapdragon Device IMEI and Repair the IMEI](https://www.gizdev.com/backup-restore-snapdragon-device-imei)
+* [How To Backup and Restore Snapdragon Device IMEI and Repair the IMEI](https://www.gizdev.com/backup-restore-snapdragon-device-imei)
+
+
 
 
