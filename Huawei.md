@@ -1,1 +1,1 @@
-* [RNE-L21](https://forum.xda-developers.com/t/upgrade-to-android-oreo-huawei-mate-10-lite-100-guaranteed.3784637)
+* [RNE-L21](https://forum.xda-developers.com/t/upgrade-to-android-oreo-huawei-mate-10-lite-100-guaranteed.3784637),[link2](https://androidfilehost.com/?w=search&s=Rne-l21),[link3](https://androidhost.ru/8yw)
