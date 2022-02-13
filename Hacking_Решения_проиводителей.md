@@ -1,0 +1,1 @@
+* [Intel Software Guard Extensions](https://habr.com/ru/amp/post/392789), [8 предназначений Intel SGeX](https://habr.com/ru/company/intel/blog/385171), [Часть 1, основы Intel SGX](https://habr.com/ru/company/intel/blog/312002)
