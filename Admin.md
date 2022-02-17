@@ -16,3 +16,8 @@
 * [VoIP](https://github.com/d3vk17N0/wiki-1kit/wiki/Asterisk-PBX)
 
 * [Ansible](https://github.com/d3vk17N0/wiki-1kit/wiki/Ansible)
+
+
+* [Рабочая температура видеокарт](https://www.complace.ru/neispravnosti-kompyutera/rabochaya-temperatura-videokart)
+
+
