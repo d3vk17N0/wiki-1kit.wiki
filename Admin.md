@@ -1,7 +1,6 @@
-* [Younohost](https://pcnews.ru/blogs/otkrytaa_platforma_dla_svoih_kak_i_zacem_ispolzovat_yunohost-1075142.html#gsc.tab=0)
+* [Younohost](https://habr.com/ru/company/ruvds/blog/553138/)
 
-* [VPN (vc)](https://vc.ru/dev/66942-sozdaem-svoy-vpn-server-poshagovaya-instrukciya)
-
+* [VPN](https://github.com/d3vk17N0/wiki-1kit/wiki/VPN)
 
 * [Reset Password on Windows](http://www.hackcave.net/2015/10/hack-windows-10-login-password-in-2.html?m=0)
 
