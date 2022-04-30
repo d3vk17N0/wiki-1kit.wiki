@@ -1,4 +1,5 @@
 * [PC](#)
+* [My hardware](https://github.com/d3vk17N0/wiki-1kit/wiki/My_hardware)
 * [POST BIOS](http://xiod.ru/post-kodyi-ami-bios)
 * [Notebooks](#)
 * [Sony PlayStation](https://github.com/d3vk17N0/wiki-1kit/wiki/SonyPlayStation)
